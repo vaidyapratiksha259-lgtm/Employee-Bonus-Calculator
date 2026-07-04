@@ -1,0 +1,4 @@
+com\mycompany\employeebonus\EmployeeBonusServlet.class
+com\mycompany\employeebonus\resources\JakartaEE10Resource.class
+com\mycompany\employeebonus\JakartaRestConfiguration.class
+com\mycompany\employeebonus\Employee.class
